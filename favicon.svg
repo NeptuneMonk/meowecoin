@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 4 48 54">
+  <style>
+    .mark {
+      fill: none;
+      stroke: #1f2328;
+    }
+    .eye {
+      fill: #1f2328;
+    }
+    @media (prefers-color-scheme: light) {
+      .mark { stroke: #1f2328; }
+      .eye { fill: #1f2328; }
+    }
+    @media (prefers-color-scheme: dark) {
+      .mark { stroke: #f2f3f5; }
+      .eye { fill: #f2f3f5; }
+    }
+  </style>
+  <defs>
+    <mask id="m">
+      <rect x="0" y="0" width="64" height="64" fill="#fff"/>
+      <rect x="26" y="49" width="12" height="10" fill="#000"/>
+    </mask>
+  </defs>
+  <g mask="url(#m)">
+    <path class="mark" d="M14.5 27.5 L16.5 8.5 L27.5 18.8 Q32 17.6 36.5 18.8 L47.5 8.5 L49.5 27.5 Q53.5 34.5 50.5 42.5 Q45.5 55 32 55 Q18.5 55 13.5 42.5 Q10.5 34.5 14.5 27.5Z" stroke-width="4.2" stroke-linejoin="round"/>
+  </g>
+  <g class="eye">
+    <ellipse class="eye" cx="25" cy="36" rx="2.8" ry="3.6"/>
+    <ellipse class="eye" cx="39" cy="36" rx="2.8" ry="3.6"/>
+  </g>
+</svg>
