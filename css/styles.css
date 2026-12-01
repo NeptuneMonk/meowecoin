@@ -735,3 +735,23 @@ html.doc-tech #reader-technical { display: block; }
   .listing-grid > li:first-child .listing-logo { height: auto; min-height: 88px; }
   .listing-grid > li:first-child .listing-logo img { max-height: none; width: min(100%, 300px); }
 }
+
+
+/* DustForge cat mark in listings and whitepaper headers. */
+.brand .nav-cat,
+.doc-kicker .nav-cat {
+  display: inline-flex;
+  color: var(--text);
+  line-height: 0;
+  flex: none;
+}
+.brand .cat-mark {
+  width: 30px;
+  height: 30px;
+  display: block;
+}
+.doc-kicker .cat-mark {
+  width: 28px;
+  height: 28px;
+  display: block;
+}
